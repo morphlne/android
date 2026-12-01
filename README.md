@@ -62,3 +62,10 @@ This repository has my practice projects from Google's **[Android Basics with Co
 
 * **[U05_02_MarsPhotos](./U05_02_MarsPhotos)** | **[UI](https://morphlne.github.io/android/#mars-photos)** - App that loads real Mars rover photos from the internet and shows them in a grid.<br>
   `Retrofit` `Coil` `Kotlin Coroutines` `Serialization` `Dependency injection` `ViewModel`
+
+---
+
+## Unit 6: Data persistence
+
+* **[U06_01_Inventory](./U06_01_Inventory)** | **[UI](https://morphlne.github.io/android/#inventory)** - Inventory management app that persists item records locally using a SQLite database.<br>
+  `Room` `SQLite` `DAO` `Flow` `CRUD` `Repository Pattern` `NavHost`
